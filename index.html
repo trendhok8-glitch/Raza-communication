@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b0b">
+<title>RAZA COMMUNICATION | Mobile Store</title>
+<style>
+:root{--gold:#d6ad55;--gold2:#f3d88e;--bg:#090909;--panel:#151515;--muted:#aaa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f4ed;font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090909ed;border-bottom:1px solid #3a3020;backdrop-filter:blur(12px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:16px}.brand{font-weight:900;letter-spacing:1.5px}.brand span{color:var(--gold)}
+nav{display:flex;gap:22px;font-size:14px;color:#ddd}nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:#17120a;padding:12px 18px;border-radius:7px;font-weight:800;border:0;cursor:pointer}
+.btn:hover{background:var(--gold2)}.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.hero{padding:76px 0 65px;background:radial-gradient(ellipse at 80% 25%,#49371955,transparent 42%),linear-gradient(135deg,#101010,#080808)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,70px);line-height:1.03;margin:15px 0}.gold{color:var(--gold)}.lead{color:#c6c0b4;max-width:570px;font-size:17px}
+.hero-card{border:1px solid #6b552d;border-radius:18px;padding:28px;background:linear-gradient(145deg,#201b11,#101010);box-shadow:0 20px 60px #0008}
+.hero-card .phone{font-size:100px;text-align:center;filter:drop-shadow(0 8px 15px #d6ad5544)}
+.hero-card h3{text-align:center;color:var(--gold2);margin:0}.hero-card p{text-align:center;color:#aaa;margin:5px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+section{padding:62px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:34px;margin:6px 0}.section-head p{color:var(--muted);margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.product,.contact-card{background:var(--panel);border:1px solid #30291d;border-radius:12px;padding:22px}
+.feature .ico{font-size:28px}.feature h3{margin:8px 0;color:var(--gold2)}.feature p{color:#aaa;margin:0;font-size:14px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{padding:0;overflow:hidden}.product-art{height:155px;background:linear-gradient(145deg,#2a2419,#111);display:grid;place-items:center;font-size:58px}.product-body{padding:18px}.product h3{margin:0 0 5px}.product p{color:#aaa;font-size:14px;min-height:42px;margin:0 0 15px}.product .btn{width:100%;font-size:14px}
+.install{background:linear-gradient(120deg,#211a0e,#111);border-block:1px solid #4c3b1d}.install-grid{display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px}.install h2{font-size:32px;margin:0 0 8px}.install p{color:#c3bbaa;margin:0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-card h3{color:var(--gold2);margin-top:0}.contact-card p{color:#bbb}.small{font-size:12px;color:#888}
+footer{border-top:1px solid #30291d;padding:25px 0;color:#888;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none}.hero{padding:55px 0}.hero-grid,.install-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:420px;margin:auto}.features,.products{grid-template-columns:1fr 1fr}.install-grid .btn{justify-self:start}}
+@media(max-width:470px){.features,.products{grid-template-columns:1fr}.actions .btn{width:100%}.hero-card .phone{font-size:78px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span>RAZA</span> COMMUNICATION</a>
+  <nav><a href="#home">Home</a><a href="#services">Services</a><a href="#mobiles">Mobiles</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20RAZA%20COMMUNICATION.%20I%20want%20to%20make%20an%20inquiry." target="_blank" rel="noopener">WhatsApp Us</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div><div class="eyebrow">Your trusted mobile shop</div><h1>Upgrade Your<br><span class="gold">Connection.</span></h1>
+ <p class="lead">Explore mobile phones, ask about installment options, and get in touch with RAZA COMMUNICATION directly on WhatsApp.</p>
+ <div class="actions"><a class="btn" href="#mobiles">Explore Mobiles</a><a class="btn outline" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20please%20share%20mobile%20phone%20availability%20and%20prices." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+ </div>
+ <div class="hero-card"><div class="phone">📱</div><h3>RAZA COMMUNICATION</h3><p>Mobiles • Installments • Accessories</p></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Shop with confidence</h2><p>Contact us to check current availability and details.</p></div>
+<div class="features">
+ <article class="feature"><div class="ico">📱</div><h3>Mobile Phones</h3><p>Ask us about available mobile phones, models and prices.</p></article>
+ <article class="feature"><div class="ico">🗓️</div><h3>Installment Options</h3><p>Interested in buying on installments? Message us to discuss the available terms and advance.</p></article>
+ <article class="feature"><div class="ico">🎧</div><h3>Accessories & Services</h3><p>Ask about mobile accessories and available shop services.</p></article>
+</div></div></section>
+<section id="mobiles"><div class="wrap"><div class="section-head"><div class="eyebrow">Browse & enquire</div><h2>Mobile Collection</h2><p>These are inquiry categories. Message us for the latest stock and prices.</p></div>
+<div class="products">
+ <article class="product"><div class="product-art">📱</div><div class="product-body"><h3>Android Phones</h3><p>Looking for an Android phone? Ask about available models.</p><a class="btn" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20I%20am%20interested%20in%20Android%20phones.%20Please%20share%20available%20models%20and%20prices." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+ <article class="product"><div class="product-art">🍎</div><div class="product-body"><h3>iPhone</h3><p>Ask us about iPhone availability, condition and pricing.</p><a class="btn" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20please%20share%20available%20iPhone%20models%20and%20prices." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+ <article class="product"><div class="product-art">🎧</div><div class="product-body"><h3>Mobile Accessories</h3><p>Contact us to check which accessories are currently available.</p><a class="btn" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20please%20share%20available%20mobile%20accessories." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+</div></div></section>
+<section class="install"><div class="wrap install-grid"><div><div class="eyebrow">Easy inquiry</div><h2>Want a phone on installments?</h2><p>Send us a WhatsApp message. We’ll discuss available phones, advance payment and installment terms.</p></div><a class="btn" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20I%20want%20to%20buy%20a%20mobile%20on%20installments.%20Please%20share%20available%20options%20and%20terms." target="_blank" rel="noopener">Ask about installments</a></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Visit or message us</h2></div>
+<div class="contact-grid"><div class="contact-card"><h3>RAZA COMMUNICATION</h3><p>📍 Tando Muhammad Khan, Pakistan</p><p>📲 WhatsApp: 0325 8877701</p><p class="small">For stock, prices, installment details and shop directions, contact us directly.</p><a class="btn" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20I%20want%20to%20contact%20RAZA%20COMMUNICATION." target="_blank" rel="noopener">Message the Shop</a></div>
+<div class="contact-card"><h3>Quick Order / Inquiry</h3><p>Tap below to start a WhatsApp chat. Tell us which phone or accessory you’re looking for.</p><a class="btn" href="https://wa.me/923258877701?text=Assalam-o-Alaikum%2C%20I%20want%20to%20place%20an%20inquiry%20with%20RAZA%20COMMUNICATION." target="_blank" rel="noopener">Start WhatsApp Chat</a><p class="small">WhatsApp opens on your device. Availability and prices are confirmed by the shop.</p></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> RAZA COMMUNICATION</span><span>Black & Gold • Tando Muhammad Khan</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
